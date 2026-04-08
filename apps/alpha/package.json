@@ -1,0 +1,9 @@
+{
+  "name": "@repro/alpha",
+  "version": "1.0.0",
+  "dependencies": {
+    "@repro/shared": "workspace:*",
+    "express": "^5.1.0"
+  },
+  "trustedDependencies": ["esbuild"]
+}

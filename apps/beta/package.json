@@ -1,0 +1,8 @@
+{
+  "name": "@repro/beta",
+  "version": "1.0.0",
+  "dependencies": {
+    "@repro/shared": "workspace:*",
+    "express": "^5.1.0"
+  }
+}

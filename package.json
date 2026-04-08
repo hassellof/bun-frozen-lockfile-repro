@@ -1,0 +1,5 @@
+{
+  "name": "frozen-lockfile-repro",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"]
+}
